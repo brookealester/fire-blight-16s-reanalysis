@@ -1,0 +1,10 @@
+raw_data/
+results/
+envs/
+ref/
+logs/
+tmp/
+metadata/
+*.qza
+*.qzv
+*.fastq.gz
